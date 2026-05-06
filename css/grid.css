@@ -1,0 +1,252 @@
+*{
+    box-sizing: border-box;
+}
+
+.grid{
+    display:grid;
+}
+
+.nav-grid{
+    grid-template-columns: 2fr 0.5fr 0.5fr 0.5fr;
+    /* background-color:rgb(80,80,255); */
+    padding: 1rem 1rem;
+    gap:.5rem;
+}
+
+.imagery{
+    display:grid;
+}
+
+.QA{
+    display:grid;
+    padding-top:3rem;
+}
+
+
+/* .compatibility-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:0.1rem;
+
+} */
+
+
+/* 
+@media (min-width > 100rem){
+    .details-grid{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        padding:1rem  1rem;
+    }
+    .comp-grid{
+        padding:2rem  2rem;
+    }
+    .title-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+
+} */
+
+/* For Krystals image on energys.html */
+/* Mobile  */
+/* --- ENERGY CARDS RESPONSIVE LAYOUT --- */
+/* Mobile-first layout */
+.energys-wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem;       
+    max-width: 75rem;    
+    margin: 0 auto;  
+
+    align-items: stretch;
+}
+
+
+
+.energys-img {
+    width: 100%;      
+    max-width: 25rem;     
+    border-radius: 2rem;
+    display: block;
+    margin: 0 auto;
+    height: auto;
+}
+.nav-button {
+    color: rgb(255, 255, 255);
+    background-color: #6B8F7A;
+    font-size: 2rem;
+    text-decoration: none;
+
+    text-align: center;
+    padding: 0.5rem;
+    margin-top: 4rem;
+
+
+    border-radius: 1rem;
+
+    transition-property: background-color;
+    transition-duration: 0.4s;
+}
+.energys-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    background-color: #a7b59e;
+    padding: 2rem;
+    border-radius: 2rem;
+    width: 100%;
+    margin: auto;
+    place-items: center;
+    text-align: left;
+    height: auto;   
+}
+
+        .b{
+            font-size: 1rem;
+            text-align: center;
+            margin-top:1rem;
+        }
+
+
+/* Tablets and up */
+@media (min-width: 43.75rem) {
+    .energys-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+        align-items: stretch;
+    }
+
+    .energys-img {
+        max-width: 25rem;
+        border-radius: 2rem;
+        text-align: center;
+
+    }
+
+    .energys-grid {
+        width: 100%;
+        height: 100%;
+    }
+
+
+    
+    .item{
+        font-size:1.2rem;
+    }
+
+}
+
+/* Large screens */
+@media (min-width: 80rem) {
+    .energys-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 80rem;
+        margin: auto;
+    }
+
+    .energys-img {
+        max-width: 25rem;
+        border-radius: 2rem;
+    }
+
+    /* bobbi */
+    .description-grid {
+        gap: 5rem;
+    }
+
+    .description {
+        display: grid;
+        grid-template-columns: 0.8fr 1fr;
+
+    }
+
+    .item {
+        font-size: 2rem;
+    }
+
+    .title-page-grid {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+        margin-bottom:4rem;
+
+    }
+}
+
+
+
+
+/* Melody's pages */
+.bubble-list{
+    list-style:none;
+    padding:0rem;
+    margin:0rem;
+    padding-left:2rem;
+    padding-right:1rem;
+    margin-bottom:2rem;
+    gap:0.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.item{
+    background-color:rgb(217, 226, 219);
+    color:rgb(74, 84, 83);
+    padding:0.5rem;
+    border-radius:4rem;
+    text-align:center;
+    font-size:0.8rem;
+}
+.picture-text-grid {
+        display: grid;
+                background-color: #a7b59e;
+                margin-bottom:2rem;
+                border-radius:1rem;
+                        margin-top: 2rem;
+    }
+
+    /* .picture-text-grid .nav-button {
+        grid-column: 2; 
+    }
+    
+    .picture-text-grid .attributes {
+        grid-column: 2;   
+        margin-top: -20rem;
+        margin-bottom: 4rem;
+    } */
+    
+/* The attributes text BELOW the green box */
+.attributes {
+    font-size: 1.5rem;
+    color: black;
+    margin-top: 1rem;
+    text-align: center;
+}
+/* 
+.picture-text-grid img {
+    width: 100%;
+    max-width: 35rem;
+    height: auto;
+    aspect-ratio: 4 / 3;  
+    object-fit: cover;
+    border-radius: 2rem;
+} */
+
+.description-grid {
+    display: grid;
+    grid-template-columns: 0.6fr 1fr;
+    background-color: rgb(153, 170, 145);
+    padding: 1rem;
+    margin: 0rem;
+    border-radius: 1.5rem;
+    gap: 0rem;
+
+
+}
+
+
+
+
+
+
+
